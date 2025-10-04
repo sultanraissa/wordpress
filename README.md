@@ -1,2 +1,2 @@
-# Wordpress-website
+# wordpress-website
 project website mata kuliah pemograman web interaktif 2
