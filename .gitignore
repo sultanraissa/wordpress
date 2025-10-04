@@ -1,0 +1,10 @@
+# Cache dan backup
+/wp-content/cache/*
+/wp-content/backups/*
+
+# File konfigurasi sensitif
+wp-config.php
+
+# OS files
+.DS_Store
+Thumbs.db
